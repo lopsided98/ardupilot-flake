@@ -22,11 +22,11 @@
     "arducopter-beta": {
       "flake": false,
       "locked": {
-        "lastModified": 1793834050,
-        "narHash": "sha256-ZWaoG1yFdvg70kAFBxElczukXsw0FfIqTKf2L8434c0=",
+        "lastModified": 1794616066,
+        "narHash": "sha256-zm8BVwl/lpzy9jV5pIH0FfuWmVLzS7hfbCo7Jw6T9TQ=",
         "ref": "refs/tags/ArduCopter-beta",
-        "rev": "bf693f316b0144fb4fac3893956f80f4c277fa3f",
-        "revCount": 71872,
+        "rev": "d9c5097c3d8333435712ffed86bca8ce00c4bb46",
+        "revCount": 71884,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/ArduPilot/ardupilot"
@@ -41,11 +41,11 @@
     "arducopter-stable": {
       "flake": false,
       "locked": {
-        "lastModified": 1791844638,
-        "narHash": "sha256-NEE4ZmEVD3W1y/nINDrCH9c+qJXR6JfqHIAb42+jZ7s=",
+        "lastModified": 1794616066,
+        "narHash": "sha256-zm8BVwl/lpzy9jV5pIH0FfuWmVLzS7hfbCo7Jw6T9TQ=",
         "ref": "refs/tags/ArduCopter-stable",
-        "rev": "fb773567896014da007bca58358704d4a0d8516f",
-        "revCount": 71830,
+        "rev": "d9c5097c3d8333435712ffed86bca8ce00c4bb46",
+        "revCount": 71884,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/ArduPilot/ardupilot"
@@ -60,11 +60,11 @@
     "arduplane-beta": {
       "flake": false,
       "locked": {
-        "lastModified": 1793834050,
-        "narHash": "sha256-ZWaoG1yFdvg70kAFBxElczukXsw0FfIqTKf2L8434c0=",
+        "lastModified": 1794616066,
+        "narHash": "sha256-zm8BVwl/lpzy9jV5pIH0FfuWmVLzS7hfbCo7Jw6T9TQ=",
         "ref": "refs/tags/ArduPlane-beta",
-        "rev": "bf693f316b0144fb4fac3893956f80f4c277fa3f",
-        "revCount": 71872,
+        "rev": "d9c5097c3d8333435712ffed86bca8ce00c4bb46",
+        "revCount": 71884,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/ArduPilot/ardupilot"
@@ -79,11 +79,11 @@
     "arduplane-stable": {
       "flake": false,
       "locked": {
-        "lastModified": 1791844638,
-        "narHash": "sha256-NEE4ZmEVD3W1y/nINDrCH9c+qJXR6JfqHIAb42+jZ7s=",
+        "lastModified": 1794616066,
+        "narHash": "sha256-zm8BVwl/lpzy9jV5pIH0FfuWmVLzS7hfbCo7Jw6T9TQ=",
         "ref": "refs/tags/ArduPlane-stable",
-        "rev": "fb773567896014da007bca58358704d4a0d8516f",
-        "revCount": 71830,
+        "rev": "d9c5097c3d8333435712ffed86bca8ce00c4bb46",
+        "revCount": 71884,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/ArduPilot/ardupilot"
@@ -115,11 +115,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794495034,
-        "narHash": "sha256-E0hYoioqUtM2XmPPvYYpJgdADF5AW9oOoPSEiM9dTHQ=",
+        "lastModified": 1795095985,
+        "narHash": "sha256-DOTZsOOoEtOY0ysY9L6JzyDHZm4lGBr6P1bt1mFXcRw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2074cc672349f14240fb7ea90d509e0b643e9dd4",
+        "rev": "19cfded70b91ca0981373973c5b1efffdd4d6647",
         "type": "github"
       },
       "original": {
